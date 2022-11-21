@@ -1,5 +1,3 @@
-Welcome to the SDRSharp.HiDPI wiki!
-
 ### HiDPI mode off
 ![HiDPI off](https://user-images.githubusercontent.com/26070386/203162230-c46807af-a7fb-4d27-89ce-4b86cf77eaca.png)
 
